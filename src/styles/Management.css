@@ -1,0 +1,336 @@
+/* Management Pages */
+.management-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.management-container h1 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.management-container h2 {
+  color: #555;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+/* Forms */
+.management-form {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  border: 1px solid #e0e0e0;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+  background-color: white;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+  display: inline-block;
+}
+
+.btn-primary {
+  background-color: #667eea;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.btn-primary:hover {
+  background-color: #5568d3;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.btn-success {
+  background-color: #48bb78;
+  color: white;
+}
+
+.btn-success:hover {
+  background-color: #38a169;
+}
+
+.btn-info {
+  background-color: #4299e1;
+  color: white;
+}
+
+.btn-info:hover {
+  background-color: #3182ce;
+}
+
+.btn-danger {
+  background-color: #f56565;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #e53e3e;
+}
+
+.btn-sm {
+  padding: 6px 12px;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+/* Tables */
+.table-container {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+table thead {
+  background-color: #f5f5f5;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+table td {
+  padding: 15px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+}
+
+table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+table tbody tr.active-row {
+  background-color: #e3f2fd;
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge-critical {
+  background-color: #fed7d7;
+  color: #c53030;
+}
+
+.badge-high {
+  background-color: #feebc8;
+  color: #c05621;
+}
+
+.badge-medium {
+  background-color: #bee3f8;
+  color: #2c5282;
+}
+
+.badge-low {
+  background-color: #c6f6d5;
+  color: #22543d;
+}
+
+.badge-open {
+  background-color: #fed7d7;
+  color: #c53030;
+}
+
+.badge-assigned {
+  background-color: #feebc8;
+  color: #c05621;
+}
+
+.badge-in-progress {
+  background-color: #bee3f8;
+  color: #2c5282;
+}
+
+.badge-completed {
+  background-color: #c6f6d5;
+  color: #22543d;
+}
+
+.badge-resolved {
+  background-color: #c6f6d5;
+  color: #22543d;
+}
+
+.badge-closed {
+  background-color: #e2e8f0;
+  color: #2d3748;
+}
+
+.badge-cancelled {
+  background-color: #e2e8f0;
+  color: #2d3748;
+}
+
+.badge-archived {
+  background-color: #cbd5e0;
+  color: #2d3748;
+}
+
+.badge-pending {
+  background-color: #fef5e7;
+  color: #9a6c00;
+}
+
+/* Admin Dashboard */
+.dashboard-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 30px;
+  border-radius: 8px;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.current-user {
+  margin-bottom: 20px;
+}
+
+.current-user h3 {
+  margin: 0 0 15px 0;
+  font-size: 18px;
+}
+
+.user-info {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 4px;
+}
+
+.user-info p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.role-info {
+  margin-top: 40px;
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.permissions-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: white;
+}
+
+.permissions-table th,
+.permissions-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.permissions-table th {
+  background-color: #f5f5f5;
+  font-weight: 600;
+}
+
+/* Admin Dashboard Role Badges */
+.badge-admin {
+  background-color: #fed7d7;
+  color: #c53030;
+}
+
+.badge-manager {
+  background-color: #feebc8;
+  color: #c05621;
+}
+
+.badge-staff {
+  background-color: #bee3f8;
+  color: #2c5282;
+}
+
+.badge-viewer {
+  background-color: #e2e8f0;
+  color: #2d3748;
+}
+
+.badge-warning {
+  background-color: #feebc8;
+  color: #c05621;
+}
+
+.badge-secondary {
+  background-color: #e2e8f0;
+  color: #2d3748;
+}
+
+.badge-danger {
+  background-color: #fed7d7;
+  color: #c53030;
+}
+
+/* No Data Message */
+.no-data {
+  text-align: center;
+  padding: 40px 20px;
+  color: #999;
+  font-style: italic;
+}
